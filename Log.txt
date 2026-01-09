@@ -1,0 +1,9 @@
+Program started successfully 
+OPENGL INFORMATION 
+****************** 
+OpenGl Vendor : NVIDIA Corporation 
+OpenGl Renderer : NVIDIA GeForce RTX 3070 Ti/PCIe/SSE2 
+OpenGl Version : 4.6.0 NVIDIA 572.70 
+****************** 
+initialize() completed successfully 
+Program terminated successfully 
