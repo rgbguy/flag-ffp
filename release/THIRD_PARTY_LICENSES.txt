@@ -1,0 +1,47 @@
+Flag Tutorial -- third-party software
+=======================================
+
+FlagTutorial.exe contains the following third-party software. Its licence is reproduced below as it requires.
+
+  1. Dear ImGui 1.92.0 by Omar Cornut (the control panel), with its Win32 and OpenGL2 backends
+  2. stb_truetype 1.26, stb_rect_pack 1.01 and stb_textedit 1.14 by Sean Barrett, as modified
+     and bundled with Dear ImGui (used under Alternative B of their licence: public domain)
+
+It also uses parts of Windows (Win32, OpenGL) and the Microsoft Visual C++ runtime library,
+linked statically as Microsoft's licence permits.
+
+=================================================================================================
+1. Dear ImGui
+   https://github.com/ocornut/imgui
+
+The MIT License (MIT)
+
+Copyright (c) 2014-2025 Omar Cornut
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+=================================================================================================
+2. stb_truetype, stb_rect_pack, stb_textedit
+   https://github.com/nothings/stb
+
+Public Domain (www.unlicense.org), Alternative B of the stb licence:
+This is free and unencumbered software released into the public domain.
+Anyone is free to copy, modify, publish, use, compile, sell, or distribute this
+software, either in source code form or as a compiled binary, for any purpose,
+commercial or non-commercial, and by any means.

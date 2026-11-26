@@ -59,7 +59,8 @@ If you just want the app, download it from [itch.io](https://rgbguy.itch.io/flag
 | `Window.h`, `Window.rc`, `rgbguy.ico`, `*.bmp` | Resource IDs, resource script, app icon, flag images |
 | `imgui*.cpp`, `imgui*.h`, `imstb_*.h` | [Dear ImGui](https://github.com/ocornut/imgui) with the Win32 + OpenGL2 backends |
 | `run.bat` | Build-and-run script |
-| `itch/` | Cover, banner and page text for the itch.io page |
+| `itch/` | itch.io page kit: `page.md` (paste-ready text), `CHECKLIST.md`, cover, banner, background |
+| `release/` | `README.txt` and `THIRD_PARTY_LICENSES.txt` that go in the download zip |
 
 ## Credits
 
