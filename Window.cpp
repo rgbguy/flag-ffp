@@ -152,7 +152,7 @@ int WINAPI WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpszCmdLi
     // Create Window
     hwnd = CreateWindowEx(WS_EX_APPWINDOW,
                         szAppName,
-                        TEXT("Sagar Kalbande - Smiley"),
+                        TEXT("rgbguy's Flag Tutorial"),
                         WS_OVERLAPPEDWINDOW | WS_CLIPCHILDREN | WS_CLIPSIBLINGS | WS_VISIBLE,
                         screenWidth/2 - WIN_WIDTH/2,
                         screenHeight/2 - WIN_HEIGHT/2,

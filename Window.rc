@@ -1,5 +1,5 @@
 #include "Window.h"
 
 MYICON ICON rgbguy.ico
-IDBITMAP_SMILEY BITMAP "harryPotter.bmp"
+IDBITMAP_SMILEY BITMAP "rgbguy_flag.bmp"
 

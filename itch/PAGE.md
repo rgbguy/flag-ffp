@@ -9,8 +9,10 @@ Everything below goes into **Edit project** or **Edit theme** on itch.io. To kee
 | itch field | File | Size |
 |---|---|---|
 | Cover image (Edit project, right column) | `itch/cover.png` | 630 × 500 (itch's recommended size) |
-| Banner (Edit theme → Images → Banner) | `itch/banner.png` | 960 × 300 (fits the default 960 px column) |
-| Screenshots (Edit project, right column), in this order | `screenshots/flag.gif`, `screenshots/points.png`, `screenshots/wireframe.png`, `screenshots/textured.png` | 1920 × 1080 stills; the GIF is 500 × 300, 2.8 MB |
+| Banner (Edit theme → Images → Banner) | `itch/banner.png` | 960 × 300, transparent: it has no box of its own and melts into the page background |
+| Background image (Edit theme → Images → Background, repeat) | `itch/background.png` | 512 × 512 tile, the same one as your profile |
+| Screenshots (Edit project, right column), in this order | `screenshots/flag.gif`, `screenshots/points.png`, `screenshots/wireframe.png`, `screenshots/textured.png` | 1920 × 1080 stills; the GIF is 520 × 292, 2.3 MB |
+| Download (Uploads) | `itch/FlagTutorial-Windows.zip` (not in git, made locally) | Replaces `Flag.7z`. New build: the flag now shows your mascot and "RGB GUY", the window title is "rgbguy's Flag Tutorial", and the icon is your gamepad logo |
 
 These replace the two current screenshots. itch recommends 3 to 5, a GIF counts as one, and the first screenshot is the one shown in pop-ups on browse pages.
 Once you upload the banner, it replaces the page title, so you don't need both.
@@ -93,7 +95,7 @@ UI by [Dear ImGui](https://github.com/ocornut/imgui) (Omar Cornut, MIT licence).
 | Classification | Games, with Genre **Educational** (or Tools, to sit next to Spirograph Maker) |
 | Release status | Released |
 | Pricing | Free (or "$0 or donate" if you'd like tips) |
-| Upload | Tick **Windows** on the file. Consider re-uploading as `.zip` instead of `Flag.7z`: Windows 10 can't open `.7z` without 7-Zip. A clear name helps, e.g. `FlagTutorial-Windows.zip` |
+| Upload | Upload `itch/FlagTutorial-Windows.zip`, tick **Windows**, and delete the old `Flag.7z` (Windows 10 can't open `.7z` without 7-Zip) |
 | Tags (max 10) | `educational`, `gamedev`, `tutorial`, `opengl`, `graphics`, `math`, `flag`, `simulation`, `cpp`, `imgui` |
 | Made with | C++, OpenGL, Dear ImGui |
 | Inputs | Keyboard, Mouse |
@@ -107,8 +109,10 @@ UI by [Dear ImGui](https://github.com/ocornut/imgui) (Omar Cornut, MIT licence).
 
 | Setting | Value |
 |---|---|
-| BG / BG2 | `#0B0D12` / `#0B0D12` (matches the banner) |
-| Text | `#E6E8EE` |
+| BG | `#0B0D16` (your profile's base colour) |
+| Background image | `itch/background.png`, repeat |
+| BG2 | `#0B0D16`, BG2 alpha about 80% (More options). The tile shows faintly through the column, and the transparent banner sits on it with no edge. |
+| Text | `#EEF1F8` |
 | Link / Buttons | `#FFD240` (the title yellow) |
 | Header font / Body font | Inter (Google Fonts) |
 | Screenshots | Sidebar |

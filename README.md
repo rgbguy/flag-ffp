@@ -47,7 +47,7 @@ You need Windows and Visual Studio 2022 with the **Desktop development with C++*
 2. `cd` into this folder.
 3. Run `run.bat`. It deletes the old build, compiles everything with `cl.exe`, links `Window.exe` and starts it.
 
-The flag image is compiled into the exe as a resource. To use a different one, change the bitmap in `Window.rc` (`IDBITMAP_SMILEY BITMAP "harryPotter.bmp"`) to any 24-bit `.bmp` and rebuild.
+The flag image is compiled into the exe as a resource. To use a different one, change the bitmap in `Window.rc` (`IDBITMAP_SMILEY BITMAP "rgbguy_flag.bmp"`) to any 24-bit `.bmp` and rebuild.
 
 If you just want the app, download it from [itch.io](https://rgbguy.itch.io/flag-tutorial).
 
